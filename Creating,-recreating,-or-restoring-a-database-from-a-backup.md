@@ -25,7 +25,7 @@ This will do the following:
 
 1. In the terraform config you must set or modify the following:
 
-    1. `final_snapshot_identifier` to a name of your choosing
+    1. `final_snapshot_identifier` to a name of your choosing (must contain only letters, digits, or hyphens)
     1. `snapshot_identifier` to the same name as `final_snapshot_identifier`
     1. `lifecycle` to just an empty config: `{}`
     1. comment out the `name` property (C-style block comment syntax): `/* name = "fec" */`
